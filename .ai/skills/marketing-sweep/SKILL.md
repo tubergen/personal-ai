@@ -27,6 +27,8 @@ Flag separately rather than lumping in - he decides these case by case:
 
 Marketing that gets archived with the rest but is **never unsubscribed**:
 - CoinList (`noreply@coinlist.co`) - archive, do not unsubscribe (his rule, Oct 2026). Copies arrive on several plus-aliases (+123, +emailconfirm1, +testest, +3); that's expected, leave them subscribed.
+- TJ Partnership Fund (`info@tjpartnershipfund.org`) - archive, do not unsubscribe (his rule, Dec 2026). Giving Tuesday and alumni fundraising blasts.
+- The Princeton Charter Club (display name; sent through bonfiremail.com from a per-recipient address like `gmail.com=...PCC...@bonfiremail.com`, so match on the name, not the address) - archive, do not unsubscribe (his rule, Dec 2026). "Please Support Charter's Annual Appeal!" is the example.
 
 ## Report format he likes
 

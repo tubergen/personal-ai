@@ -23,6 +23,10 @@ Classify the whole inbox once, then give him **one message with three sections**
 
 Anything that fits none of the three categories stays in the inbox and doesn't need mentioning individually - a one-line count is enough.
 
+## Always archive, no confirmation needed
+
+- **Coinwatch weekly emails** - subject starts "Coinwatch weekly: Trading stats for ..." (from `team@coinwatch.co`, the Team Google Group, addressed to customers). Always archive them, no label, without listing them for approval or asking (his rule, Dec 2026: "You don't need to ask me about those ever"). Just report the count afterward. This covers only the "Coinwatch weekly" subject - other team@coinwatch.co mail (quote notifications, coverage-terms changes, moderator reports) is not included.
+
 ## Reporting back
 
 After his go: what was unsubscribed (with confirmation-page results), what got labeled 4_Payments, what was archived, and the inbox count before and after.
