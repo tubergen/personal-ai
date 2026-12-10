@@ -31,6 +31,12 @@ Mail that had a purpose for about 60 seconds and is dead weight after: it was ne
 
 - privacy policy / terms of service / legal-terms update notices ("We've updated our Terms of Use", "Updates to X's Privacy Statement") - read-once legal notices from vendors he uses; CVS, Asana, and Google/YouTube payment-terms notices are the examples
 
+- appointment confirmations and reminders for an appointment that has already happened (Fellow Barber "Your upcoming appointment ...", Acuity "New Appointment" / "Appointment Reminder", cal.com "30 Min Meeting between ..."), including ones superseded by a reschedule. His rule, Dec 2026: "we can pretty much always archive this". An appointment still ahead stays in the inbox. Exception: a confirmation that carries something he may still need after the date (post-op or aftercare instructions, attached forms) - list it separately and let him decide
+
+- calendar invites and acceptances for an event that is already over ("Accepted: ... @ Wed Nov 25, 2026 ...", "Invitation: ... @ ...", "Accept: ...", "Appointment booked: ..."). Same rule, Dec 2026 - pretty much always archive. Invites for events still ahead stay put
+
+- building notices for something that has already happened - maintenance visits, fire drills, water shut-offs and the like from his building's management (Tristar, `@tristareq.com`, "80 Fourth Avenue ..." subjects such as "HVAC bi-monthly maintenance, Thursday October 22nd" or "GCS Fire Drill, 1:45pm, TODAY"). Always archive once the date has passed, no need to ask (his rule, Dec 2026); just report the count. A notice for a date still ahead stays in the inbox. Rent and payment mail for the building (ClickPay) is not this
+
 His example: "Sign in to Grok Bot".
 
 ## What to leave alone
